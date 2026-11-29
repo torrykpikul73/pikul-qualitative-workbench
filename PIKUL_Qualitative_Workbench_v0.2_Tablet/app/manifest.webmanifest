@@ -1,0 +1,11 @@
+{
+  "name": "PIKUL Qualitative Workbench",
+  "short_name": "PIKUL Workbench",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f6f4",
+  "theme_color": "#173f36",
+  "description": "Offline qualitative research and policy analysis workstation"
+}
